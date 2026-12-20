@@ -1,0 +1,1680 @@
+{
+  "schema": 1,
+  "version": "3.0.0",
+  "release": "https://github.com/qnianjinri-del/AnywhereXR/releases/download/v3.0.0/",
+  "packs": [
+    {
+      "file": "AnywhereXR-Worlds-v3.0.0.zip",
+      "bytes": 343456993,
+      "sha256": "ad5f2e3268211fc85b7fb8692bdc2f4c360a2685fb62becc65942df3c619a469",
+      "entries": {
+        "Banks.jpg": {
+          "bytes": 9405931,
+          "sha256": "cc738fdfd0e31ee555a68e19d1b457dc287d54afe9c3dd5bbd0da5b42383f7df"
+        },
+        "Banks.wtr": {
+          "bytes": 317284,
+          "sha256": "28414f45bd969f67a3e0bd92fce01a4ca65522bb02b91bd51717813376b83c9e"
+        },
+        "Basin.jpg": {
+          "bytes": 12518284,
+          "sha256": "7d85d43dac7dad4c4d3c1a44e413880b43d69c1b8ecafc67c587c4935aa56fb6"
+        },
+        "Basin.wav": {
+          "bytes": 1351808,
+          "sha256": "79d0f737ff9727119d86b3c8e60222724f47d2f2043e7a727ca34140b7dbd9e4"
+        },
+        "Basin.wtr": {
+          "bytes": 1006500,
+          "sha256": "8ba1a0712cffb978eed489d5d8a029ef13aeaddc60ebf436fe86916e19298b86"
+        },
+        "Boundary.wtr": {
+          "bytes": 792728,
+          "sha256": "11278e7ce8f9cfda2db048eb582fe3914332f55b804f62ff8f14db1edc8cb035"
+        },
+        "Branches.jpg": {
+          "bytes": 13930,
+          "sha256": "da771feb55c4ff9032f4f4db3bd90cc75805cf036febdb74e5e3906e2b350416"
+        },
+        "Branches.wtr": {
+          "bytes": 3253564,
+          "sha256": "b8386d5bb716eeee4dbeaa254875c849176553e6188bc5100bbde1dfd32543cb"
+        },
+        "Bronze.jpg": {
+          "bytes": 11781676,
+          "sha256": "766144a09fc24b831077188ebd3cb07c0c0691b6d200a3b93f96aa59e961c056"
+        },
+        "Bronze.wtr": {
+          "bytes": 7476036,
+          "sha256": "5fbfb7c5e2312eb19f1cc8025bfd171bb846efdb23d5ecde214554b4e4dc3ef3"
+        },
+        "Cistern.jpg": {
+          "bytes": 14635416,
+          "sha256": "0a2329b9b7b4728377d89046e7169e4e5bbd68ba7f3862041b2ab918f8a2ca84"
+        },
+        "Cistern.wtr": {
+          "bytes": 1872148,
+          "sha256": "6a8fb6eb1e5c8220a5706d4e4115be6ab744591537931c4807b2cf18b8ab7714"
+        },
+        "CisternDay.jpg": {
+          "bytes": 12317674,
+          "sha256": "cd3cd6d90e3567e0d50b18e9925d027c9c8db84b037b7d56ea29d302562b564c"
+        },
+        "Contacts.png": {
+          "bytes": 1549320,
+          "sha256": "98ed9956eb5435dd115e302af7897560e40b5359d1e8ff2ff6ce320eeb756dd7"
+        },
+        "Course.jpg": {
+          "bytes": 9699094,
+          "sha256": "21abf306593d11ea9218013eefcce5d69f38100e8386ff12dbef875fe026780f"
+        },
+        "Course.wtr": {
+          "bytes": 275140,
+          "sha256": "fae586d5e4fd2dcb9ddfd964127929a23a756480e0da2a15939cc82faaba08db"
+        },
+        "Cover.jpg": {
+          "bytes": 1287174,
+          "sha256": "acfb51b4e5ddc23c2f595fffa0b1faca95b359115888c5ada1bf516e41640599"
+        },
+        "Cradle.png": {
+          "bytes": 217411,
+          "sha256": "64e13f8805604655ffe988a5b18d0248e1165593618476d054a86a06111214fe"
+        },
+        "Dawn.wav": {
+          "bytes": 271724,
+          "sha256": "1522d98f69441d262fc816671032d311435cae8c995593d18fed5d3c10f1a9f8"
+        },
+        "Drum0.wav": {
+          "bytes": 105644,
+          "sha256": "aad5466e267151367aa34825e5f7531ca4272426e7e0b190bf583bc817468551"
+        },
+        "Drum1.wav": {
+          "bytes": 105644,
+          "sha256": "e4796b9ad12c0365627fe8637e4491a0741fdb2a9e7f288b86efec15b252cec9"
+        },
+        "Drum2.wav": {
+          "bytes": 105644,
+          "sha256": "e6859af65b40ef43e506e86545ce90a3fab9104c2c26d8134bce276a9452bef5"
+        },
+        "Eaves.jpg": {
+          "bytes": 15226349,
+          "sha256": "9c6347ae585acc8ec8c1a0be868f9e500ca124f9d1e97b3c3c097d8ecdd4bf45"
+        },
+        "Eaves.wtr": {
+          "bytes": 5054592,
+          "sha256": "1fa14c31bb52ce20479fb55aabbd0fb433f8589d52295632f70700efc193c219"
+        },
+        "Eddy.jpg": {
+          "bytes": 1573906,
+          "sha256": "e597733b9938b4f4ba5f1a707054dc6c4e6a96176ca7c07381c0b021b93b1593"
+        },
+        "Enter.wav": {
+          "bytes": 230444,
+          "sha256": "790e218456279f249919e028230361c64ff25da9f24384c457f04a39f4d359ce"
+        },
+        "Finder.wtr": {
+          "bytes": 904548,
+          "sha256": "05e6fb480c60426287d09090620823f2a0c9c1b3d63aa8490ecf159129ffa41a"
+        },
+        "Flights.jpg": {
+          "bytes": 13611592,
+          "sha256": "6184538afd38e653a6c4fe7789853260ca4fb420ac01f62137b277aa24bf5ba3"
+        },
+        "Flights.wtr": {
+          "bytes": 7969564,
+          "sha256": "62d27a484e2b3e3274851f6d2de5175f14cafa887576b3e234f93cbf83329c92"
+        },
+        "Flow.json": {
+          "bytes": 175412,
+          "sha256": "5d533660bd22b90bafc493076366ca23618527a68189e8a4a16a0a8743993a72"
+        },
+        "Foam.jpg": {
+          "bytes": 10391,
+          "sha256": "92b7182a9313336d8f86a2e551b88e1b41d4818c940b4c37a8915660acc0dc17"
+        },
+        "Froth.wtr": {
+          "bytes": 7528,
+          "sha256": "ce49e99ddd8ddb0a7905bf1abd7cfaafd068ff3747b70dfa416eb62b653176da"
+        },
+        "Gouache.jpg": {
+          "bytes": 87960,
+          "sha256": "902be42455829196af4903e0a7f98b14a35ed553af258efc33c8eeefecb63df3"
+        },
+        "Grove.wav": {
+          "bytes": 762008,
+          "sha256": "1c267684216fed2d1144aaa9633fe3e226b32f8c4ba19911ca1b666015410510"
+        },
+        "InkHull.wtr": {
+          "bytes": 189064,
+          "sha256": "9e6a527617c2ab87f32844c2f06c140013415364c565d0839ee41db740f4a2f6"
+        },
+        "Leaves.png": {
+          "bytes": 5241228,
+          "sha256": "7680c4efa87bcdd11e9c714ccae642e5db9d5b33cec9845de843e3bf2a7a22e7"
+        },
+        "Leaves0.wtr": {
+          "bytes": 1055280,
+          "sha256": "5c3b41e5d49e109ef911f28cc1fe1a3474606615d3634f057585abbb84f8c66b"
+        },
+        "Leaves1.wtr": {
+          "bytes": 646800,
+          "sha256": "38a5305ed2b332d512b46e439b96c40c0e01b843839c7b3dbaf79e9e41ff67d3"
+        },
+        "Leaves2.wtr": {
+          "bytes": 748180,
+          "sha256": "a7dc5a580a1f0e1ea98f9900a43fb07b422dc6de0e3af7ffe3a97a6bb1ff394f"
+        },
+        "Leaves3.wtr": {
+          "bytes": 1041960,
+          "sha256": "f149f221fc62f819c4c41cf3f28cd9c79f02d79f743fc893d5cd0bde86c96f6b"
+        },
+        "Leaves4.wtr": {
+          "bytes": 1711068,
+          "sha256": "3d9e03c5b77ba392880d6d48a66239692f160f83228a6b91fadd591991731020"
+        },
+        "Leaves5.wtr": {
+          "bytes": 5200020,
+          "sha256": "a64d050c2c26e724228b837c86f5ac3ed3a9733ff61ecc35a79b948151ebc329"
+        },
+        "Leaves6.wtr": {
+          "bytes": 4950936,
+          "sha256": "b74f1b1c9e3e8d560681983d16ed011431ae8044fbe4ec8e1e511865729b3c71"
+        },
+        "Leaves7.wtr": {
+          "bytes": 1961928,
+          "sha256": "a1246e6356997436eac392ec6e44c632621af2e6d7896b145ae28d759b2fbde8"
+        },
+        "Lift.wav": {
+          "bytes": 140204,
+          "sha256": "8f7886913f254ed6c54dacb0d73278b90cbd434686cd3e966556a6b3cc9844e3"
+        },
+        "Lime.png": {
+          "bytes": 853,
+          "sha256": "7db0ce5911a5d06fb8fbaf45f75d6cc900b481952471d3280d16a2d070ad9f0e"
+        },
+        "Marbles.jpg": {
+          "bytes": 12218760,
+          "sha256": "8ec3295fb5e61e5a54972d00585b4dc23d4e9bef47a3269326736b602792ffdd"
+        },
+        "Marbles.wtr": {
+          "bytes": 616600,
+          "sha256": "dcf51316d1ea1210ea5f6de139c47097665821fd7cedc8325ce3626fd542f5c7"
+        },
+        "NOTICE.txt": {
+          "bytes": 25851,
+          "sha256": "0d9144f168e42b73358c1b579195823db5d666c0f36b9a8e5eb6ca0c788c65a0"
+        },
+        "Open.wav": {
+          "bytes": 311084,
+          "sha256": "dbb758960f20a1b4792fcafb08a548ea288ec9500d20b648f0361f2ec2200894"
+        },
+        "Orders.jpg": {
+          "bytes": 15456293,
+          "sha256": "810b574dc6e7094f345227e6dc79f73790a14d05025cc53140a815227e380502"
+        },
+        "Orders.wtr": {
+          "bytes": 7175592,
+          "sha256": "2fc52b960dee36e53d1f8d3ab3abde396b0438c64779ce5f2c03fd2561ba4b22"
+        },
+        "Paths.grid": {
+          "bytes": 1131544,
+          "sha256": "75dd33b798efb8df1aaf1b3cde8b9b8714af02323ea921dd66462e66b75dd1fb"
+        },
+        "Perimeter.jpg": {
+          "bytes": 11204306,
+          "sha256": "be6effd71a92494ad645ef41d103366934c31e1aa02edbb0331be69b1ae65b61"
+        },
+        "Perimeter.wtr": {
+          "bytes": 3986796,
+          "sha256": "592b59920960c4a165b3e095f96f71db4a0448a971dc8faf875aed68559f7734"
+        },
+        "Phial.wtr": {
+          "bytes": 50440,
+          "sha256": "a5b75ce251039166129168c0d18ded6b6509e94149feeeff67c5538b25e2aab4"
+        },
+        "Pit/Air.wav": {
+          "bytes": 672044,
+          "sha256": "b1f3043deeea9fbf771ba7fec252c56eff197dca460f4c924984745e167590cb"
+        },
+        "Pit/Catch.wav": {
+          "bytes": 63980,
+          "sha256": "46529059114a03c735bb6060696fa2fcb2529f5672f4c97c39171f0e0b0868e6"
+        },
+        "Pit/Compressor.wav": {
+          "bytes": 672044,
+          "sha256": "f65a6cfa2927d0a3affa87bf0b1336e080ad7b0a7277036d9d35c3c7a9691ef8"
+        },
+        "Pit/Cylinder.wav": {
+          "bytes": 50348,
+          "sha256": "a3b015b5dbea4fe197cff870caba5762e7a7b5bcd3ac3165e3f6b8f6d2439921"
+        },
+        "Pit/Driver.wav": {
+          "bytes": 77804,
+          "sha256": "81ffd8f75f481054eda6e512f07d7ce673a56cc1ea49f92e7ce32f698f4f1a7f"
+        },
+        "Pit/High.wav": {
+          "bytes": 576044,
+          "sha256": "19d61c306b588c71a04cfd52aee8df77a109b5ed84d63c8a91f15afad08bb92b"
+        },
+        "Pit/Hinge.wav": {
+          "bytes": 85388,
+          "sha256": "7ceab0bca6e9a7c284cad5ce404f9a5a30b88d881af07a2baaa3191216900b51"
+        },
+        "Pit/Impact.wav": {
+          "bytes": 63980,
+          "sha256": "cd2f64e1e1e219749562dfab278056a62b60f166334f8e57a0ed2145c103e687"
+        },
+        "Pit/Latch.wav": {
+          "bytes": 68204,
+          "sha256": "69888416836a9cf262071eaaae0a2e743be615bdd1d26ba44644b6b9c016d2df"
+        },
+        "Pit/Liner.wav": {
+          "bytes": 121964,
+          "sha256": "4dd32a88539d57c819731d872e76914a6e9a49388bba5784181e90256f5dc51e"
+        },
+        "Pit/Low.wav": {
+          "bytes": 480044,
+          "sha256": "b6a2f15a74f91d006599497f312c6f88cc39b90e4515b21d059c4b6ceeafe1ab"
+        },
+        "Pit/Ratchet.wav": {
+          "bytes": 63980,
+          "sha256": "58ea6e3064f057dcda6cdbf6747d643f6db744e4d18ceb602d61678ff04aee4a"
+        },
+        "Pit/Release.wav": {
+          "bytes": 97004,
+          "sha256": "dd31c772512a37d165541ab4cc14977e5bba787ba2834d2596628a62ff9ed840"
+        },
+        "Pit/Roadbed.wav": {
+          "bytes": 672044,
+          "sha256": "b27c99aade30eb4d7e7ed7218abd51935a91f2fa3bdaa8dfe0e9e32cab017a98"
+        },
+        "Pit/Roll.wav": {
+          "bytes": 305324,
+          "sha256": "60c4914a89c362e7a7786e763a136126ed684ad5d6b61ead7e7e7f759835d2b1"
+        },
+        "Pit/SeatNut.wav": {
+          "bytes": 63980,
+          "sha256": "1e16ea43aa80427ee2b1b1083d58c4f414e8c4ebfcaf7032da62b9af7657fd78"
+        },
+        "Pit/Servo.wav": {
+          "bytes": 288044,
+          "sha256": "1bf67906063d9065ca379a9fc0dd5b010890238119804fef944afd2cdb676057"
+        },
+        "Pit/ShiftDown.wav": {
+          "bytes": 51884,
+          "sha256": "6e78e890347da04d4e5166e5a104f80299c1f6db0dc84d46eb413014819bf8be"
+        },
+        "Pit/ShiftUp.wav": {
+          "bytes": 51884,
+          "sha256": "b52c0f2259626eb44e1835bd0c049396be73d1f87946781cd884f4a7dd0008bb"
+        },
+        "Pit/Shower.wav": {
+          "bytes": 960044,
+          "sha256": "770884c8ac04fd3699599a896aed76775b90ef7951f7a67d38686884c8933ab2"
+        },
+        "Pit/Slipstream.wav": {
+          "bytes": 672044,
+          "sha256": "76e49120f081ba301dfd9fabfd47faa46e19f34f738c79778445016c9e91f770"
+        },
+        "Pit/Start.wav": {
+          "bytes": 153644,
+          "sha256": "a6b1ce8374991fc146714686b07733f97490a1c790d01e34fb2a6f1d77dbe61f"
+        },
+        "Pit/Sweep.wav": {
+          "bytes": 63980,
+          "sha256": "c8222e9bd89d37f3e4bb32bddbffb5a20bea5546421e91c17ba0b2333852d7eb"
+        },
+        "Pit/Tone.wav": {
+          "bytes": 48044,
+          "sha256": "df2f3eff092b19d5fc36527c410ce760c89ff4f9ceb87b521363855bb8c92d70"
+        },
+        "Pond.wtr": {
+          "bytes": 609164,
+          "sha256": "786bceb0f7f67109c77518943091bee37ee68e6f916f8abdbe18cb7deb423180"
+        },
+        "Pores.png": {
+          "bytes": 2952754,
+          "sha256": "edff07efd87c4c21677be88ffe7941ad982627a1ffc54a4af2a1794d56e07994"
+        },
+        "Pulse.wtr": {
+          "bytes": 12640,
+          "sha256": "fcdc61d431999f4255b2873b9575e5d2181ffa7b7cf0f213f01a5ad66901aac0"
+        },
+        "Return.wrg": {
+          "bytes": 11038228,
+          "sha256": "0eae1b110356c53366cd78ade22b6bccec75b9407db54e4f6df3661c577222c4"
+        },
+        "Rill.wav": {
+          "bytes": 590708,
+          "sha256": "821d8b585477a467781e8c2040757df191a17c840783d0cb0d099b6c64a7929c"
+        },
+        "Ripples.jpg": {
+          "bytes": 698308,
+          "sha256": "625bd2df3c9c7755b7fdb48aba8171195222efa2f6099a1bf49a65d5f228a164"
+        },
+        "Rush.wav": {
+          "bytes": 1074068,
+          "sha256": "fd1275014f1ea83815b23191df2e98fc5062eb0ddd28a948e6815d34b8ea1075"
+        },
+        "Screen.jpg": {
+          "bytes": 12965185,
+          "sha256": "08cbf01ba38aa9a8ada90431c45681ba6fc40a0d59b1ec17863f2b36eebf00d4"
+        },
+        "Screen.wtr": {
+          "bytes": 2007100,
+          "sha256": "66319d6eb9cc4db15fa588edad26d1e3440af162f7a75a3127cd5a7f42fb54c8"
+        },
+        "Seat.wav": {
+          "bytes": 155564,
+          "sha256": "0be2d60bb1eb791ab97266548b4fb4b28e2f6615dec4f32ad9b2b49e161ca2ab"
+        },
+        "Silver.png": {
+          "bytes": 53188,
+          "sha256": "41f84d753572bfecba83ed5a360f95fc9d8a24a58b02e501540b2d885fa12e03"
+        },
+        "Sky.jpg": {
+          "bytes": 743323,
+          "sha256": "59076b6a4bf06a3da52ae2f58a33c65e2ceb32f603ebf6d2f9fb986cae0d3798"
+        },
+        "Sky.wtr": {
+          "bytes": 816828,
+          "sha256": "5379029fb73d4d98d4b44286f0f02951ef0073caa296389bf4e8fc43d5b726b1"
+        },
+        "Source.jpg": {
+          "bytes": 11369128,
+          "sha256": "27709929ee8c040e656a6f6b5e43429a7f8d782a78a00cc3c4b2a018c28f9336"
+        },
+        "Source.wtr": {
+          "bytes": 2038032,
+          "sha256": "0ea6e79c8427f9af25e3d4dab156b95149501013de6c3c6b93f520b264fe3ed6"
+        },
+        "Stair.jpg": {
+          "bytes": 12101720,
+          "sha256": "6804c28fa66a7754f5423aac801a595e4a18f0314d7df337151b8c7d738fa710"
+        },
+        "Stair.wtr": {
+          "bytes": 237768,
+          "sha256": "93fefcba50005b076e8ee467ef6aa212c6add20b003966ab5bf0338c7161961f"
+        },
+        "Steles.jpg": {
+          "bytes": 17157677,
+          "sha256": "a339e629a33e9168b714dcd9f4c71cbe0877414ca9a7ccb9ca7a78f78856fc7e"
+        },
+        "Steles.wtr": {
+          "bytes": 8681184,
+          "sha256": "28e6ad156776871cd3c1ffa9159944d1d156188fc3be917674c6b2358bcb482d"
+        },
+        "StelesDay.jpg": {
+          "bytes": 14074995,
+          "sha256": "d784ab1a9cd89aa20f33b76ba95326b3df9516cebc8b7df86a268927a6fbb523"
+        },
+        "Stir.wav": {
+          "bytes": 518444,
+          "sha256": "f708e48aa7cf479a0db476a156ab276b0ae841be7ffccda9a3a6aba4c471392c"
+        },
+        "Towers.jpg": {
+          "bytes": 16098511,
+          "sha256": "84e016020092b71b529110e991f7b11b7463383cf3162d98055f39fb0a77f1f5"
+        },
+        "Towers.wtr": {
+          "bytes": 4884120,
+          "sha256": "f923f0e6b89b7e84a1ee6b40e983afb0718bd835e6bf8501103f8df54b701cf2"
+        },
+        "Unknown.jpg": {
+          "bytes": 385294,
+          "sha256": "381107c7c6e8bd16ef2d6aa1a9ce2feab8124e04b01ebcf42f24e0a1dc616306"
+        },
+        "Volutes.jpg": {
+          "bytes": 15557044,
+          "sha256": "4c0aded87d9aa0af4663b791321b79224b93899409de25e4005fdb83e9234de4"
+        },
+        "Volutes.wtr": {
+          "bytes": 4489312,
+          "sha256": "af2603f8afa72cac71fa6980e6c8decd5e65acf4d2a020f64dc33e7851a16d06"
+        },
+        "VolutesDay.jpg": {
+          "bytes": 11954354,
+          "sha256": "46d8503d1fb2fbc12d3890027b5a366f56bc946a97cea75e8e0132f8e016e223"
+        },
+        "Walk.jpg": {
+          "bytes": 11367517,
+          "sha256": "7e4622151c7495bd8cd8854f516ebd9f51b2aa76945b577c9ca5277cd8dac589"
+        },
+        "Walk.wtr": {
+          "bytes": 1789612,
+          "sha256": "69d03d0bda3f6e490ca556e5c7a87f97bf421cc4fa77cd534d1cc55e1ac41a82"
+        },
+        "West.jpg": {
+          "bytes": 8303786,
+          "sha256": "f5878e583041280143910265f9e8c357c4a30d9b70a834091ea3f78c8717d89c"
+        },
+        "West.wtr": {
+          "bytes": 3590288,
+          "sha256": "eec9a2a0390e59fb3fdf63012a7b9b7ab5ec7f969b4fde2880d7e89aad41bc18"
+        },
+        "WestPath.json": {
+          "bytes": 15915,
+          "sha256": "504d2a614446f29dc7b1a0d34db9f1173af3ac47f7416353957edaada9dd3ec1"
+        }
+      }
+    },
+    {
+      "file": "AnywhereXR-Arc07-v3.0.0.zip",
+      "bytes": 375319053,
+      "sha256": "ececd5ecf8e9926331dc78a82a0538165bf6de4e6566404067d4beaca5689f16",
+      "entries": {
+        "Orbit/Actuator.wav": {
+          "bytes": 258284,
+          "sha256": "e98d74be4c2904d9b33bec18e4dba9787e7d68d1d22fc28b96bc155f39867195"
+        },
+        "Orbit/Anodized.png": {
+          "bytes": 549,
+          "sha256": "db100bcd7c51b6464fc5defee9d749a088aabd404b24b3bc45bfac7de4f28346"
+        },
+        "Orbit/Aster.jpg": {
+          "bytes": 8120827,
+          "sha256": "fcc8ff8d6a42a8e00d1a87ed1185d0e552806927e9701dd4d0fd790ad9310f62"
+        },
+        "Orbit/Basis.bin": {
+          "bytes": 24405528,
+          "sha256": "56d3fbddd0464ab7a5b66c7b443e53108ee09b01ee7e805bf76992adc83482b3"
+        },
+        "Orbit/Bayer.f32": {
+          "bytes": 52800,
+          "sha256": "745dc1e13d9c3d086f5d4bee9e16891117ed189d69afd29315d31033dc2986ec"
+        },
+        "Orbit/Beacon.wav": {
+          "bytes": 334124,
+          "sha256": "ebed0a8171ce61a4504439c73ab615bc6c769d14f34c1913a4dfa3dfc5a8f3ff"
+        },
+        "Orbit/BerthIBL.rgba16": {
+          "bytes": 37748736,
+          "sha256": "8aecb309505b382b24b8fa6a610b2905710aae13d71b7e640fbf4674ad9d828e"
+        },
+        "Orbit/Berths.jpg": {
+          "bytes": 995203,
+          "sha256": "6517fe68765e2d65234a59070b24b770b6a444b4169390b096a715ef8b540724"
+        },
+        "Orbit/BlueDock.rgba16": {
+          "bytes": 37748736,
+          "sha256": "463a04a35d1c46331b657085abea7dc9301876caaa4e8f3e2e324f8268ba4e1b"
+        },
+        "Orbit/BounceCabin.jpg": {
+          "bytes": 6928433,
+          "sha256": "ef0fd7b69c60151aa9ba6d2d1b7364bcd7887db37bafef9cd0664f4995874380"
+        },
+        "Orbit/BounceCabin.ktx": {
+          "bytes": 22369984,
+          "sha256": "f8885e54382a5f3c36b7cd9dddbee714ba2c2c34b47c5584e473511a812e2a0f"
+        },
+        "Orbit/BounceHelm.jpg": {
+          "bytes": 8853898,
+          "sha256": "7932cef7af773f979db3f581c00a17ea6a4b020fd0497d07982fae231384a706"
+        },
+        "Orbit/BounceHelm.ktx": {
+          "bytes": 22369984,
+          "sha256": "e7490317e689c0535ae671ee673fda5341271071f086b377f991818a705e6cb0"
+        },
+        "Orbit/BounceKiteBody.jpg": {
+          "bytes": 5711354,
+          "sha256": "6cc322df32bca3ee7b3f6c40be119f097a60a4d5729364762b9faeaf2d59ff18"
+        },
+        "Orbit/BounceKiteBody.ktx": {
+          "bytes": 12583292,
+          "sha256": "eaa328db93642b1453967b42e4a61782df8aad344f9ed34fe5d885a70d4ea490"
+        },
+        "Orbit/BounceShutter.jpg": {
+          "bytes": 3040797,
+          "sha256": "5415b04a4b7ecc4786f053fbff76247ab2d394a2be58fd29b30d45ce29ca9cda"
+        },
+        "Orbit/BounceShutter.ktx": {
+          "bytes": 22369984,
+          "sha256": "0ef2938b6aa3cb749faa57374be40aed459b8b3d0e75785029af8d366836cb9e"
+        },
+        "Orbit/BounceSurround.jpg": {
+          "bytes": 2446973,
+          "sha256": "d30b127637aa3c501b2c9d2fc54b4d73c4526e0a229022c086ff0c8c677b1fda"
+        },
+        "Orbit/BounceSurround.ktx": {
+          "bytes": 22369984,
+          "sha256": "14fc6624232b1a64ecf2913bd9ccf16622139ed1eda9048a2d6d6d1ffc6c8e31"
+        },
+        "Orbit/CabinAir.wav": {
+          "bytes": 886124,
+          "sha256": "5f6d63794663a92544aaba388a3b9723eecafd2dba5f7a8a8199747e969973a1"
+        },
+        "Orbit/Center.wav": {
+          "bytes": 334124,
+          "sha256": "f30bdf525c93ca71d2c44ffb7ed6d153e41fea886f07554f720aa1e22279e3fb"
+        },
+        "Orbit/Cities.jpg": {
+          "bytes": 1051578,
+          "sha256": "1ee0d0d9efd2ead68019c66701701468c19989441188fe167f1995086edb99b0"
+        },
+        "Orbit/Conduct.png": {
+          "bytes": 336,
+          "sha256": "35e62af6d40f3a74530667370080cca64975d460aa4d1c12cc828aa739788603"
+        },
+        "Orbit/Corona.wav": {
+          "bytes": 1287404,
+          "sha256": "518fd289202ded63eb6d4ca9b05911c91b66b5f98848cbce95c3670cd9d01844"
+        },
+        "Orbit/DeckLCD0.png": {
+          "bytes": 67887,
+          "sha256": "1e0f9851f5c74807bcfc036b5362f6296c1607e93e03fba158aa1191d32f4ea6"
+        },
+        "Orbit/DeckLCD1.png": {
+          "bytes": 71715,
+          "sha256": "2c4a94d3c0ad224f85dc8c2f9b6c26f430488f2966fe905fd6070060ce5e4f5f"
+        },
+        "Orbit/DockPins.wav": {
+          "bytes": 178124,
+          "sha256": "72068ed2b2d6c090c860a89c1eabf96e3722223c1a76ac6af3e288766aed615a"
+        },
+        "Orbit/Exposure.bin": {
+          "bytes": 1038369,
+          "sha256": "e5be5f8b72a7b7fcb709f81ab59811a751006c49dd905768058896992d57d347"
+        },
+        "Orbit/Foil.jpg": {
+          "bytes": 435683,
+          "sha256": "14ff028e066abf9fbb21dbdeaa17adfdeb1fb9bc0a39c5339e469cb4477c9ff4"
+        },
+        "Orbit/FoilGloss.jpg": {
+          "bytes": 410930,
+          "sha256": "e2a23c71c5b834bef4be5ec11329146129f91d6ec66b05a522e05b333be3af1d"
+        },
+        "Orbit/FoilNormal.jpg": {
+          "bytes": 672423,
+          "sha256": "d579bc6bdcb1af5c8b785b71c031d16edb062b7b0db5c172739474a618a9a49a"
+        },
+        "Orbit/Graft.jpg": {
+          "bytes": 1928884,
+          "sha256": "79b5ac271e6aefe24b96e4518ce349464b83d12397e7dd1a59c70161ad0bac9e"
+        },
+        "Orbit/GraftGloss.jpg": {
+          "bytes": 1804785,
+          "sha256": "a74aa8fda3901fe6e1b431238f094e2679087bce902aa2829e690fbb32bf8e86"
+        },
+        "Orbit/GraftNormal.jpg": {
+          "bytes": 1973608,
+          "sha256": "a01229d2b63e6480c830784bd3495d20602eed712f4942149a4300feb9d8faca"
+        },
+        "Orbit/Halo.jpg": {
+          "bytes": 7863639,
+          "sha256": "07a8247a94000c725365f710ec30832b44f36749c7406f32998020135f2c1653"
+        },
+        "Orbit/Halo.ktx": {
+          "bytes": 17476736,
+          "sha256": "6d88da5628cdd3cd9eff844d06798d4a451d67d64ca3bdcbc1c226ab558ed457"
+        },
+        "Orbit/Lattice.jpg": {
+          "bytes": 502259,
+          "sha256": "0c1d8f2ce807fddb22595791890e6c3dff86c7a82c9816d518374c41e707f3c7"
+        },
+        "Orbit/LiftDeck.wav": {
+          "bytes": 357164,
+          "sha256": "c09b386e53f62898c17831ee19756ec44fb7e939350a60971c39999ed31139c0"
+        },
+        "Orbit/Matte.png": {
+          "bytes": 336,
+          "sha256": "78991561723421b0067e7ac548d027e8ab932a3c5d872a6abe33dd920e1c5389"
+        },
+        "Orbit/Milled.jpg": {
+          "bytes": 368520,
+          "sha256": "266599ef876af2dd2f5558ae3333255b5c3839be26435aa42b149e4106cd9044"
+        },
+        "Orbit/MilledGloss.jpg": {
+          "bytes": 343092,
+          "sha256": "c6e0958ceb8abc70154656229a7a20c811bc93014b336c64cbcc22b4537f42d9"
+        },
+        "Orbit/MilledNormal.jpg": {
+          "bytes": 565934,
+          "sha256": "c7198ad713f13bcde2739c496dc7e3fcae775481ef698dc9930071514687a9b4"
+        },
+        "Orbit/Moon.wr3d": {
+          "bytes": 2728060,
+          "sha256": "ccd36ac7fc9fe7482465d9c3f97678ad9f1716dfb6ea2520dce2b001fdd4510b"
+        },
+        "Orbit/NOTICE.txt": {
+          "bytes": 25850,
+          "sha256": "b09d3ca319615313b25cf933b625b2e5353e89dae339a767df00929b1cb93d35"
+        },
+        "Orbit/Nocturne.rgba16": {
+          "bytes": 37748736,
+          "sha256": "4f965abffa552e61435c3c140aec77d9f97f9ff9b012128c6212070dd27a3aa6"
+        },
+        "Orbit/Notch.wav": {
+          "bytes": 38444,
+          "sha256": "c35dcadb742a2c731a4ff3472c5d451750f826affaa9c9997d9ce75e0c2ef584"
+        },
+        "Orbit/Occlusion.png": {
+          "bytes": 131,
+          "sha256": "1b59df31b57ce5c4b7ce769b74a16ee7e6bfa231f1a7fb1333a8479fd4e6b3a9"
+        },
+        "Orbit/OpenPins.wav": {
+          "bytes": 178124,
+          "sha256": "49be79a6bd97af9397e54b7810f9b9bcb182f70a9964ad25a87332fa9ad4d8c8"
+        },
+        "Orbit/OuterProbe.rgba16": {
+          "bytes": 37748736,
+          "sha256": "0beedb185ad5fb78bf8e2bf6d5e04ccd47845367e32eb8402d58c0bbb47aa6ee"
+        },
+        "Orbit/Photons.png": {
+          "bytes": 606151,
+          "sha256": "aa5b5300f84ed757c9b1e23fd170cf88c27a2b20caaebac2b37cb2c7d8a64f30"
+        },
+        "Orbit/Pit.bin": {
+          "bytes": 42659424,
+          "sha256": "e108f0f4c43b7b27fb73bfe5d6b33d8cd16bff20b9e77bf811e728e6e81f967c"
+        },
+        "Orbit/Pit.json": {
+          "bytes": 34555,
+          "sha256": "fd1352adfe5e3db05acbb726a7b0e2f8aa950c79d4c0af82e513c6b65789fab9"
+        },
+        "Orbit/PortIBL.rgba16": {
+          "bytes": 37748736,
+          "sha256": "4886a47986d3e62fc439872d9cda36470fefa857b5bc3d937a151853a9974cc4"
+        },
+        "Orbit/Radiance.wav": {
+          "bytes": 1605164,
+          "sha256": "fb6c08cffa6d16744eac324ac4624538311db2283f3473755a79107ed0fa87df"
+        },
+        "Orbit/RelayID.png": {
+          "bytes": 73707,
+          "sha256": "b59644b3cdbe12c117e842a4767f91f805c7dc6de0d3adb36f60e99363ebf61a"
+        },
+        "Orbit/Seas.jpg": {
+          "bytes": 14879874,
+          "sha256": "8dbe4052b66ac5b07696ca1be90be4a93cfde8d7ba6d35139931d975ea74a74a"
+        },
+        "Orbit/Seas.ktx": {
+          "bytes": 51609896,
+          "sha256": "86ceea9c9a5eb52f6a27c988650c595344236c25ca9f3fb4d6846d023f9f9e9f"
+        },
+        "Orbit/Second.bin": {
+          "bytes": 8306952,
+          "sha256": "c295e7300ac4001a7bf6b51882e66003a095b3bc26d58b15d862af86ad1cbf6c"
+        },
+        "Orbit/Selene.jpg": {
+          "bytes": 8716256,
+          "sha256": "f077d813168b7ce3bffae26d86f0ad73a3de573e32afe8ec914ad5a5b7ce9e35"
+        },
+        "Orbit/Shoals.plate": {
+          "bytes": 35242016,
+          "sha256": "3736c5ca231c2830eb7aec43c7a15a7ea7ca72a1c40062a3347cecb1c3935b5a"
+        },
+        "Orbit/Signal.wav": {
+          "bytes": 375404,
+          "sha256": "87d43f9144a2760e0eaa0a729b635f365e5d0ec21a2f4593ff2cec86874dc7da"
+        },
+        "Orbit/Slope.png": {
+          "bytes": 24375648,
+          "sha256": "eed02e50d78c489adb6ff1aa1a44d62f2b944bc76a9de6a47817c7e8daca19e1"
+        },
+        "Orbit/Sunset.wav": {
+          "bytes": 334124,
+          "sha256": "25023a485a9ab5d05c5d203cb03523348f796ab17771783a4732ec5948f8ddf1"
+        },
+        "Orbit/TrackID.png": {
+          "bytes": 150103,
+          "sha256": "a1d2432b0f8e409de37b7e477438313d2434b4aaeae40cb9fca0add4cabb50d6"
+        },
+        "Orbit/Transit.wav": {
+          "bytes": 464684,
+          "sha256": "9e5f281700179671a948bf9f7921fdf0287d1ae5a61274929451051be420fe85"
+        },
+        "Orbit/Trip.wav": {
+          "bytes": 178124,
+          "sha256": "7850b18ebe924482e31f054f51258ca9ff940bac4f0781853640686d96d15be2"
+        },
+        "Orbit/Vapour.png": {
+          "bytes": 7707947,
+          "sha256": "03fc9910ac73869ceb4354c47b0eaa55279369c5088289dce8aa4b30856429d4"
+        },
+        "Orbit/Vernier.wav": {
+          "bytes": 195884,
+          "sha256": "15eaa079bceedaba99adfee0b7b4196099e7a80a998fedbe7b57cb075a063fe5"
+        },
+        "Orbit/Voyage.png": {
+          "bytes": 6175224,
+          "sha256": "bce73f8650c535e2ff9ca2cfe79ff8caa2efceefb0da3e0a9360b40e9eaa78b0"
+        },
+        "Orbit/Weather.jpg": {
+          "bytes": 9539313,
+          "sha256": "f270d6647aad970d923201591863fc865dc962520c9729c09a212526ad2f14e2"
+        },
+        "Orbit/Wings.wav": {
+          "bytes": 463724,
+          "sha256": "39b3be35d3c482a3e704cd3ac16bcd555c4d3b2db0e3bcec21887a2ab29b2324"
+        },
+        "Orbit/Zenith.wav": {
+          "bytes": 1204844,
+          "sha256": "090571f0ab1d9840de7fc8b92da806f9f124b2c2eb7f8a05def87e07a9d53969"
+        }
+      }
+    },
+    {
+      "file": "AnywhereXR-Racing-BY-NC-v3.0.0.zip",
+      "bytes": 481666865,
+      "sha256": "9810805eae7cbaa56e0e4c69fd5e5df8da6a54ebde04d5c8955a073633c55ad9",
+      "entries": {
+        "Pit/Alps.rgba16": {
+          "bytes": 16777216,
+          "sha256": "d8ac0e827516655ed8b5cb5a91ced9bd850649d4de6c9019de598c6ffa59dae6"
+        },
+        "Pit/Altitude.jpg": {
+          "bytes": 4885596,
+          "sha256": "33fc9632545f64d62f7dd9ea3298775515edda23ab40901afcb06cc4cbc39052"
+        },
+        "Pit/Altitude.ktx": {
+          "bytes": 11185184,
+          "sha256": "becec25b1978b987744f04c1a4b4f0a55f3b59c3325a4db59bb4502b59b2cfb4"
+        },
+        "Pit/ApronInk.png": {
+          "bytes": 11870,
+          "sha256": "02530f1fef0d2b1ed45dcabd0b9149d2744cb4c71e28f2753b91c295f8e657b1"
+        },
+        "Pit/Assemble.png": {
+          "bytes": 9744573,
+          "sha256": "36c839dd71af8dbb69f37a38c078362ea283491c81ee1f6cdf95fb57f8f786f6"
+        },
+        "Pit/BBegin.png": {
+          "bytes": 1584,
+          "sha256": "f22337c4c73989455664f4522a3d6eb9fe9f760ffbd026389e8992fbb4238d7e"
+        },
+        "Pit/BEntry.png": {
+          "bytes": 1584,
+          "sha256": "0527db70ca15a49d6ef83a5ae42ab384af9ef7e7707514c4930ed527439ab9cd"
+        },
+        "Pit/BEx.png": {
+          "bytes": 1483,
+          "sha256": "6c8212cc525eb74276e7274d817005557a09d179be9419df99c121ab08f39c80"
+        },
+        "Pit/BFlash.png": {
+          "bytes": 1463,
+          "sha256": "09f5236164d339d581d65c84d9ad3baa805187320fb658ce5255e81a7ea2ce99"
+        },
+        "Pit/BMark.png": {
+          "bytes": 639,
+          "sha256": "23c59a68e849321f83a184191df995389fa0541faf7f46c003a7e9085700c1be"
+        },
+        "Pit/BNeutral.png": {
+          "bytes": 938,
+          "sha256": "6098a6fdb18b47d51c43b3200e5f0f52bceb1bca720ab82102c2f49e83d76122"
+        },
+        "Pit/BOver.png": {
+          "bytes": 2109,
+          "sha256": "1c4673a3371859de19b4f7de50196be6234792d8e1cc982eb20ff65c787cee7c"
+        },
+        "Pit/BPit.png": {
+          "bytes": 1040,
+          "sha256": "fbfda718d0a6ab9c182d7ad0bef2cb5c12829c9663d6c69f336ea6bd4f59c3f3"
+        },
+        "Pit/BRadio.png": {
+          "bytes": 2126,
+          "sha256": "1f2bf0071f4df04771ba69c2d7fc30f1def5432ba07a8c7498e8bfd5cc3af256"
+        },
+        "Pit/BWater.png": {
+          "bytes": 2017,
+          "sha256": "059a98d7a09d7ed1c5f7da820536868ccce661f4b208a880057f494b9bd12ae4"
+        },
+        "Pit/BackdropDusk.jpg": {
+          "bytes": 183634,
+          "sha256": "5e11d9580ea71d3f4d939278b09d9212da96b497af5a4a6ea18204662dbb6db1"
+        },
+        "Pit/BadgeLayout.json": {
+          "bytes": 1363,
+          "sha256": "cfb3e07ebefc3d843eacb3a47ec302e33a68bb1635dedef2461869262685c10e"
+        },
+        "Pit/BakeCeiling.jpg": {
+          "bytes": 3369369,
+          "sha256": "c48a4b9c8c5c0dfbb1c658855ae4923fb2a83912cfbde23abc6e22c7e6d035a2"
+        },
+        "Pit/BakeCeiling.ktx": {
+          "bytes": 17127164,
+          "sha256": "3750f525db820dd01f632fc53c6c28c06b5a5ae2529356a20894e881481e297f"
+        },
+        "Pit/BakeHall.jpg": {
+          "bytes": 2569123,
+          "sha256": "6c56bc889ba9ad86b0e90be733a8ec21c87f77932e27c80dfbdedf65e61e83ba"
+        },
+        "Pit/BakeHall.ktx": {
+          "bytes": 22369984,
+          "sha256": "118b5807bb125e2307aae18d6b4cf1f184275538b5e9678136635bdb751bc521"
+        },
+        "Pit/BakePrint.jpg": {
+          "bytes": 4887762,
+          "sha256": "051c095c47667e042abcbb5f12f243360fee83e2f8ba6c26ce7284dc6beeeafd"
+        },
+        "Pit/BakePrint.ktx": {
+          "bytes": 22369984,
+          "sha256": "61d948e589d8bb15e3580c4f9ae44fb41680ed83b6621e84861e50bd7d0ac182"
+        },
+        "Pit/BakeStations.jpg": {
+          "bytes": 4495354,
+          "sha256": "0c611dea2639a51141ff0b8d26ae06490743113739854cb4e8a2ce85f8d8b08a"
+        },
+        "Pit/BakeStations.ktx": {
+          "bytes": 22369984,
+          "sha256": "5a7c0c9c002f83a40089b7ac7785f72ad5bf1722be711065a59c5a0c55d27267"
+        },
+        "Pit/BannerBox.png": {
+          "bytes": 53579,
+          "sha256": "eba4e396fe900a8eaac403aef029b1b579736686318230c253e445193e8c9e1e"
+        },
+        "Pit/Basis.bin": {
+          "bytes": 47307744,
+          "sha256": "225ce4f63751d7523fd0c7c7181cbadd947aa98a0f07c22f477dad1f8005114e"
+        },
+        "Pit/BayOne.png": {
+          "bytes": 23344,
+          "sha256": "23f6394b7619b8e2598e3f53c5df6ac601c92a9a8240d7d41ad1bd66b5255954"
+        },
+        "Pit/BladeL.png": {
+          "bytes": 28357,
+          "sha256": "c82359943b6a2da6de40b88e69c5417e305f55b91f5aa320b7ebbd9bb96872da"
+        },
+        "Pit/BladeR.png": {
+          "bytes": 28166,
+          "sha256": "751df4a7cd47d3e4e34ca4758515301ee65b3a390f473ae95118368c9abc5756"
+        },
+        "Pit/BlueWall.png": {
+          "bytes": 412469,
+          "sha256": "574373c068a7f962f1365e4dfb2397660eea4fae0861eee6e2fd126792aaf682"
+        },
+        "Pit/Bow.png": {
+          "bytes": 52140,
+          "sha256": "0f09a09b30bfd500d50b30748e2a47dd7f0b1ceb8203954dd547193ff9730839"
+        },
+        "Pit/BoxIDs.png": {
+          "bytes": 118702,
+          "sha256": "94cc275a61ba610cbf496bf9612dc44b133a14d6b2b872e92b737c2763d4b341"
+        },
+        "Pit/BoxShade.png": {
+          "bytes": 134348,
+          "sha256": "15825ac956420a58341fcb90d5804e99b329bf40ba0e3ff6cba636baa591e315"
+        },
+        "Pit/Braid.jpg": {
+          "bytes": 226573,
+          "sha256": "3ec77c45bff9f874179de0dcbff733814e3b09e08ee719b70d0f6aafbe5c9078"
+        },
+        "Pit/BraidGloss.png": {
+          "bytes": 69906,
+          "sha256": "b2277871ce24fbe399720bcd71ebf8c573150190b4f24577b13e3210349e5cf6"
+        },
+        "Pit/BraidNormal.png": {
+          "bytes": 239087,
+          "sha256": "d1bad788c50fc4819bf08bcbbfecdc09a469fae7b753b299f7345d4b51a1a84e"
+        },
+        "Pit/Brake.jpg": {
+          "bytes": 152031,
+          "sha256": "e79e1879e6f53a88e3c0b359e78be985b6b57f24bb6cbc07486e5d3aa031d24f"
+        },
+        "Pit/BrakeGloss.png": {
+          "bytes": 175779,
+          "sha256": "2e867e004f0988914dd6a58b68ac16fa74f060149df0842d27bd4a41c97a1078"
+        },
+        "Pit/BrakeNormal.png": {
+          "bytes": 411895,
+          "sha256": "3fc0e36bca403b9a75d1ecccbbc0229c09a7372f3d3235cddbe557165ce69f47"
+        },
+        "Pit/Brembo.png": {
+          "bytes": 5258,
+          "sha256": "3b372c53302a16900defa0ae96e30a5979f1c53e6e7da4882b223f871e5ab2ce"
+        },
+        "Pit/Brow.png": {
+          "bytes": 1658,
+          "sha256": "2076d051accd2269dcc3897a69df93c12cfabee77d83a32a2f0d90bde5619b1e"
+        },
+        "Pit/Brush.jpg": {
+          "bytes": 64596,
+          "sha256": "ab67cac3f8424d24b921e23282aed7567ac4cc8d6e81f0b020ea83925ffdd4f6"
+        },
+        "Pit/BrushGloss.png": {
+          "bytes": 53677,
+          "sha256": "b14dcd42726e0bd532d45af14db95f676a15070c4d1d04f4bd34f0c8c927aee2"
+        },
+        "Pit/BrushNormal.png": {
+          "bytes": 190861,
+          "sha256": "6ec49ad70f07a4a6b4fb6322c80ebb30aca85892c3b2eca9ed3130ea30496f4a"
+        },
+        "Pit/BurnLine.png": {
+          "bytes": 137941,
+          "sha256": "47c8b7ebe75770aaaf4fc7c0e7c22e7d24918d75c3aadc6a86f6e9b3e6ab049e"
+        },
+        "Pit/CapDiff.png": {
+          "bytes": 1584,
+          "sha256": "1e5bc5f12d2ce62d624ec4737a5585bc4cf4e4aa389a688f1aa9ca9f59210dcd"
+        },
+        "Pit/CapEngine.png": {
+          "bytes": 2230,
+          "sha256": "3155ac51a536a6752c7bd326d28b6d8d5ccc5c3f4bee2863e0e1842f1dc2bb71"
+        },
+        "Pit/CapMix.png": {
+          "bytes": 2199,
+          "sha256": "9a6507a033ccd60b64b2b8e9d5d4dacb1227ff3bc0b71a4a3e34946105c0b2c1"
+        },
+        "Pit/CapStart.png": {
+          "bytes": 3252,
+          "sha256": "c9ab3821300e022a67421e569a8346b78fbd215a96d8c30830e4cce910e09cb9"
+        },
+        "Pit/CapTraction.png": {
+          "bytes": 2394,
+          "sha256": "3922cf3879b83143c2350092380cb6869b5b717a4d5de8388b14d159bb52096e"
+        },
+        "Pit/Cavity.png": {
+          "bytes": 1210,
+          "sha256": "053968f6403e62ff0fb641c069aab9df5c0a720ae984c73f8ae33c83849e849b"
+        },
+        "Pit/Circuit.jpg": {
+          "bytes": 7533384,
+          "sha256": "a6f699a06a97f552b161cae506ce337968d68090498ddc572af7f6b103f6659e"
+        },
+        "Pit/Circuit.ktx": {
+          "bytes": 16777600,
+          "sha256": "304cff65ec45e30064e6e8e3a5e2048dcc73836ab6a49e3c35635ce9b2949b4b"
+        },
+        "Pit/CircuitGloss.jpg": {
+          "bytes": 501118,
+          "sha256": "63a0afa81c69822b2c2765a74cdf026619253a5ea83a62fb4d94547618a8e189"
+        },
+        "Pit/CircuitNormal.jpg": {
+          "bytes": 2308681,
+          "sha256": "043f754ed111157fdefabba142a3b9637056930f35d22d0121bfd182c8d589eb"
+        },
+        "Pit/Clear.png": {
+          "bytes": 522,
+          "sha256": "09ae6d6b46a193b8611f0b25d8667f8ee0f84e457642c214d05eb37e583c2d6b"
+        },
+        "Pit/Coats.png": {
+          "bytes": 23858,
+          "sha256": "e38d858b34b2cd5d22982729be03594948ba6f8a4aeb196fe4aa9975b1519b6e"
+        },
+        "Pit/ControlBox.png": {
+          "bytes": 13243,
+          "sha256": "deec132e2e56ee3755d18190ad20363519dff8cfeba57339fc4627055b87801a"
+        },
+        "Pit/CycleBlank.png": {
+          "bytes": 193575,
+          "sha256": "ca84041852e72d420f77a95e23e762d2150f22ae77577fe5589b3a6c0dfe64f0"
+        },
+        "Pit/DisplayA.png": {
+          "bytes": 117774,
+          "sha256": "69adb6b9eb855994cf003b5de7a8f1f6df55423fbc186e7f17013a80f846f438"
+        },
+        "Pit/DisplayB.png": {
+          "bytes": 181892,
+          "sha256": "76929a7731e34a2c28c84ac71399c93c96271acb2284a3fbd85423714990b930"
+        },
+        "Pit/DisplayC.png": {
+          "bytes": 126155,
+          "sha256": "e28cb13706f190ddf73e60d054259a3574736d2e03c92c2711a6579813da91e5"
+        },
+        "Pit/DisplayD.png": {
+          "bytes": 104964,
+          "sha256": "91922ba9762fe97c31c13d9aee9426342290f728651f41e5bb81da14bca46bc2"
+        },
+        "Pit/Distances.png": {
+          "bytes": 42785,
+          "sha256": "04b38a345fb1537b5faeabb5916e98d008e2b69b4c8b65e8d3f7dc82b257a193"
+        },
+        "Pit/Divider.jpg": {
+          "bytes": 467441,
+          "sha256": "ab0e411e19565f4240ec6d5a870471afdb4ebda3cec511f27c6bdbc8fbd13b43"
+        },
+        "Pit/DividerGloss.jpg": {
+          "bytes": 471508,
+          "sha256": "4d5b5eefda60d1b6228771aee8846b77041e85271b93066f0ddf3aa510961816"
+        },
+        "Pit/DividerNormal.jpg": {
+          "bytes": 552553,
+          "sha256": "c61830737e816e60bb07e07ebc6608c83d61dd8292c545966668f969b3da1971"
+        },
+        "Pit/Drag.png": {
+          "bytes": 15465,
+          "sha256": "420b1f1706c610a2892aac8147d4b56cfcf2c6b6da55b5751e0e2b5835f820f5"
+        },
+        "Pit/Drawer.png": {
+          "bytes": 120385,
+          "sha256": "0f08106dcbb4fc29b051c0b292ccd3a6a3239cccddcfb24651444cd9059afb66"
+        },
+        "Pit/DriverID.png": {
+          "bytes": 16902,
+          "sha256": "3d30aaca67f9abcae92dca204ad1ed3ea1efd2e36c5efd8f4ffc36e9496dce0c"
+        },
+        "Pit/Energy.png": {
+          "bytes": 16394,
+          "sha256": "1977b3f6f47fc3e9843fce4b1bdf038b3bd4fe8d86bebace0106a1a1d7de37cb"
+        },
+        "Pit/Epoxy.jpg": {
+          "bytes": 2092557,
+          "sha256": "702e1f1c8d1004e453ba3a7a9bece37a43916e1bd2f04617170b7351dcbfc086"
+        },
+        "Pit/Epoxy.ktx": {
+          "bytes": 5592764,
+          "sha256": "9639dd95535cfda6747547c3bf634ca9bf27113e2868037d3e348a3014eb7a7c"
+        },
+        "Pit/EpoxyGloss.png": {
+          "bytes": 2873869,
+          "sha256": "2d63cc32258d99286f0da81af0071dc74ca4bddb50ab9a2575a4d2445316cc87"
+        },
+        "Pit/EpoxyNormal.png": {
+          "bytes": 6255445,
+          "sha256": "b7c1160f93cf5a0e1957d52c8bb888d6bae6a935803bdf8691a40614406ad70d"
+        },
+        "Pit/Exclude.png": {
+          "bytes": 4786,
+          "sha256": "d4a4ef879d44426dfe3484c2d7b42589b67d30c355488c417af30420fc6a9142"
+        },
+        "Pit/Exit.png": {
+          "bytes": 5488,
+          "sha256": "7c870d62522d0604d2dbe248086c5f4c4144c249ba1c7999b8b8250f1635c755"
+        },
+        "Pit/Exposure.bin": {
+          "bytes": 4170290,
+          "sha256": "300a2bf18306149566f7f1997adef9c86e9f1766b1aa54ae8e9bba27e7716f46"
+        },
+        "Pit/Exposure.png": {
+          "bytes": 107,
+          "sha256": "e501570da108fd3c2dde9bf1c88b3ec08339d09483a3233845b7374319da9684"
+        },
+        "Pit/FastLane.jpg": {
+          "bytes": 2682088,
+          "sha256": "7de47568033b91e40e091e5b706823e66561a93e2b844569438ac4fd30231a72"
+        },
+        "Pit/FastLane.ktx": {
+          "bytes": 5592764,
+          "sha256": "db258b6e1bd7df00ce7931b84ae8b3f69add42b1fd1bc0e486669a0a913e6fe8"
+        },
+        "Pit/FastLaneGloss.jpg": {
+          "bytes": 1064100,
+          "sha256": "ecc9c5058bf984af5f052888ed0f00a6a06e15109dccd01711428c18e65b724f"
+        },
+        "Pit/FastLaneNormal.jpg": {
+          "bytes": 2704632,
+          "sha256": "eceff50feed2828d55246ab78920b2bd63c4b2e52d51816d35e744baa8372693"
+        },
+        "Pit/Fence.png": {
+          "bytes": 30417,
+          "sha256": "d15e9382d2ea958dee15924255b01223184a091fe0c8c59f6b1aa7d3b10e7d66"
+        },
+        "Pit/FinishLine.png": {
+          "bytes": 6888,
+          "sha256": "b37ae81bd4444048217c76ae82c29c931beaeecc5139b4fdc3083e04db82d90b"
+        },
+        "Pit/Fire.png": {
+          "bytes": 18746,
+          "sha256": "9f89eb34080e33132f7f964cf363eeab6ccf662c89c85eb6531e62f9825566b3"
+        },
+        "Pit/Fired.jpg": {
+          "bytes": 244039,
+          "sha256": "3b06fc123fecf59c8fe20b0f3ded020afde6b45894583d1acb543dc941f390f1"
+        },
+        "Pit/Flick.png": {
+          "bytes": 22465,
+          "sha256": "a0fc5955bb3462acbe0bb3c5376da63733e0202e41112d166d650139de049446"
+        },
+        "Pit/Fruit.png": {
+          "bytes": 20535,
+          "sha256": "2d07036d5632db886d52fa570180e7d114f4883624646c8d93041908cf5aa363"
+        },
+        "Pit/Grass.jpg": {
+          "bytes": 2230119,
+          "sha256": "0448a711a89a2649902dd2616017a345a879ebb3921102e5592c43c880e75268"
+        },
+        "Pit/Grass.ktx": {
+          "bytes": 5592764,
+          "sha256": "c4e3c173d43ecac85212a80e89861de5b27f1688bc35cf36c9d3286cb7d67e5b"
+        },
+        "Pit/GrassGloss.jpg": {
+          "bytes": 1513117,
+          "sha256": "da9b09a29b6524415b6108003690810b916fb61094bdddd264e3cd445cf134c7"
+        },
+        "Pit/GrassNormal.jpg": {
+          "bytes": 2639504,
+          "sha256": "df0f967df5ad99bda0c44bb717a4a8d3dbe3bdc48a720d91702c87ec142bd588"
+        },
+        "Pit/GridOne.png": {
+          "bytes": 113650,
+          "sha256": "e71b05aacb3ab68ed0126a40dbf9cfa759238fab090f598119a8e42a53df5b5b"
+        },
+        "Pit/GunLogo.png": {
+          "bytes": 13924,
+          "sha256": "3d8d2528822bccdb190a732cbafd3c66858f044570dcdd0a4b258e6ea1bc9d1a"
+        },
+        "Pit/Halo.png": {
+          "bytes": 11559,
+          "sha256": "6fba4c539f3926cc44916907bc21ed2d8e8ec3d7d92ec62be7621b484aa5eb01"
+        },
+        "Pit/Heat0.png": {
+          "bytes": 6964,
+          "sha256": "7ea3be75ec2aa5588f4049baae1ccdde1954598e80eeea891f15b8fbdd5ad29a"
+        },
+        "Pit/Heat1.png": {
+          "bytes": 8587,
+          "sha256": "07d9891eb95acc4e8645b7280d603e0427fe4376c520aa08a5da57f2445fb943"
+        },
+        "Pit/Heat2.png": {
+          "bytes": 8631,
+          "sha256": "b6d0c287c1d4c1c28152bf889517c557eac718e56d9c207cb7ac97f576d997ca"
+        },
+        "Pit/Heat3.png": {
+          "bytes": 9588,
+          "sha256": "f84844a7acf3164fcc30e357f62e2683a52fc139447c2df8f44c9cd614531de0"
+        },
+        "Pit/HelmetPearl.png": {
+          "bytes": 374418,
+          "sha256": "8ec6195ebd55392e590e4f2adc901e83e6a26e64a12c2129e04cdd6123954b33"
+        },
+        "Pit/Hmark.png": {
+          "bytes": 16407,
+          "sha256": "ca3185e702e9a308f75b6b6af3f353c4fa0f867096e9d86081b4661b0c156575"
+        },
+        "Pit/Iridium.png": {
+          "bytes": 24782,
+          "sha256": "dbd46721c6a9ae9da1bc18786df8ab6ba9dbc76ebf0a4d22fbcf456895077041"
+        },
+        "Pit/Kerbing.jpg": {
+          "bytes": 531706,
+          "sha256": "06070fb2d71e6222be22183ed691207eb2914759d5e73e472db070c9548ab344"
+        },
+        "Pit/KerbingGloss.jpg": {
+          "bytes": 571774,
+          "sha256": "0dc0251a2e5e29d9536f6a9528a93a0a73bc71319e96987b765567c019524832"
+        },
+        "Pit/KerbingNormal.jpg": {
+          "bytes": 622137,
+          "sha256": "b52d9e47b8ebfe289462f6f267fbba187f70101f8e5d2565b8a4d88ea50cc49a"
+        },
+        "Pit/Limit.png": {
+          "bytes": 36087,
+          "sha256": "76abe7bdbfe86c7c8a12377673e079aff5f7d4dc18e6853a2e6cc5bdd1143882"
+        },
+        "Pit/Metal.png": {
+          "bytes": 664,
+          "sha256": "67f4a8b3deacb916a2d5b8af497fe065adc8ec86cb0439289f40961823da0947"
+        },
+        "Pit/Moraine.jpg": {
+          "bytes": 1811052,
+          "sha256": "04884d3f27b2f0293e105c65b97d1230448a4e5531736c08860dcef1c39d7448"
+        },
+        "Pit/Moraine.ktx": {
+          "bytes": 3146104,
+          "sha256": "ef39f271bf11ae084150df6a17970d038851550ca3a3344012a483e295fdc057"
+        },
+        "Pit/MoraineGloss.jpg": {
+          "bytes": 1116388,
+          "sha256": "53f050f06e0a491ccedac60cc69b7b0ae6c2c1538b6e1f7c34133e5b82ff3115"
+        },
+        "Pit/MoraineNormal.jpg": {
+          "bytes": 2077045,
+          "sha256": "57c0a424257cdb3bbaf0abbcb95e40f72e50803345ef32274dfc8b22cefe4cb1"
+        },
+        "Pit/NOTICE.txt": {
+          "bytes": 26566,
+          "sha256": "e562ebac846801999022a4d8b845d630fce45f7d18a3661d6bf4b307dd934674"
+        },
+        "Pit/Nap.jpg": {
+          "bytes": 792047,
+          "sha256": "ac2ceaf4910d83fd7f730f4f460485c0e8dcce7e0bbd13bcef668c4f466239d8"
+        },
+        "Pit/NapGloss.png": {
+          "bytes": 672773,
+          "sha256": "1b01b20a2d5ebb09c20dbd4e82fa493c17c7e5dfd72523836fd98f7e53765baf"
+        },
+        "Pit/NapNormal.png": {
+          "bytes": 2125122,
+          "sha256": "ca02d29412ad3d29ad291c1019ff19f4f83cecb5c86821c3a11ccc4a2c249515"
+        },
+        "Pit/Needles.png": {
+          "bytes": 9889501,
+          "sha256": "58523336ba12d6790422404d0b2903b7c4ba3a97dd7362087ab46ffca3198408"
+        },
+        "Pit/OpticGlass.png": {
+          "bytes": 1190221,
+          "sha256": "cc568a9f68682f8b9191db529add067a4c6a0989a42ddd93c15cfb3bc39806e5"
+        },
+        "Pit/ParkSigns.png": {
+          "bytes": 160304,
+          "sha256": "95b6039d9fb01a7dcf97217daf76e8c374339aa41017164a18b6dcb2ea5faef2"
+        },
+        "Pit/Pit.bin": {
+          "bytes": 184755376,
+          "sha256": "617e57dcbfb7900ded6c36d7a1598fd49627e5ea64c7a0b73176967262baea79"
+        },
+        "Pit/Pit.json": {
+          "bytes": 452081,
+          "sha256": "24a473bab717e185fb9cde66fbfe467d6318d6c36ad36b20d8bf351268810167"
+        },
+        "Pit/PitApron.jpg": {
+          "bytes": 1522622,
+          "sha256": "bb8d13359530d91b244397d88e21a4810d9814072b5675efd2e743e0ca2192e4"
+        },
+        "Pit/PitApron.ktx": {
+          "bytes": 3146104,
+          "sha256": "ec473144cfeeb3a28593caada94f172c3b48906d3b512ff89de366a2edf657ff"
+        },
+        "Pit/PitApronGloss.jpg": {
+          "bytes": 775593,
+          "sha256": "a7307ca0ec544fe3ff7816ce672df83f97f019342c5f675182696be8d5c03d65"
+        },
+        "Pit/PitApronNormal.jpg": {
+          "bytes": 1058847,
+          "sha256": "8d8ddb0827e8cacaa2ac5cd429de76a21bad1427b8ae646710cd3fa91c85972b"
+        },
+        "Pit/Plain/BakePrint.jpg": {
+          "bytes": 4594083,
+          "sha256": "eee77bb8fac476c791f22e23b4aa17e4c4dccf483292734f710b96704d8f2e67"
+        },
+        "Pit/Plain/BannerBox.png": {
+          "bytes": 45956,
+          "sha256": "2319d59ee3301b361f2d6f8ed101a79715f495dcb303f2da18d7bb967ef4b660"
+        },
+        "Pit/Plain/BladeL.png": {
+          "bytes": 16954,
+          "sha256": "5bc3276b2dbe0fb54eb5be2803860eca1f0e6df8b0f168e7e9daaed2c6d048b3"
+        },
+        "Pit/Plain/BladeR.png": {
+          "bytes": 16871,
+          "sha256": "d362b1ec59926fe214a34ff352db0694e20e4470728fa52d50943198bbc2cc58"
+        },
+        "Pit/Plain/BlueWall.png": {
+          "bytes": 386179,
+          "sha256": "86d239a0d2026eaf3a95014f28b2cf6c14636e99ce48ab3e36ec028203bdb7d8"
+        },
+        "Pit/Plain/GridOne.png": {
+          "bytes": 107244,
+          "sha256": "7553e588402ade99e7aa70e37dd03e8ad85490117cdd81271547586fc2134c62"
+        },
+        "Pit/Plain/HelmetPearl.png": {
+          "bytes": 309410,
+          "sha256": "2b1809a83bd49f1dab076347099ff21b8671a33d117aa326899c18e28c421522"
+        },
+        "Pit/Plain/ParkSigns.png": {
+          "bytes": 143147,
+          "sha256": "cc85fc0d09613abfa8e303217d415fb7a4c1c3e732ad3c96e891603aeb3e9b09"
+        },
+        "Pit/Plain/ShroudL.png": {
+          "bytes": 77152,
+          "sha256": "2491181e6d8b02fec4ce72992260b0bf27b18a53c170d509ef28ed11693d4a8f"
+        },
+        "Pit/Plain/ShroudR.png": {
+          "bytes": 79057,
+          "sha256": "0ade0f05cbe5db0e0980f07b8e6ed151cde42ee6d2e65f893f6ce4b0f6e04d72"
+        },
+        "Pit/Plain/Sting.png": {
+          "bytes": 74464,
+          "sha256": "f827f3fa9aed54f36e89e02bf0d8809c556d149bd48b6caf39803bbb3aebedcd"
+        },
+        "Pit/Plain/Team.png": {
+          "bytes": 100962,
+          "sha256": "25fc5fd4fbb7d4516059eadd954293e2c2d42336b92fc9717a7c6c6a4317b8f4"
+        },
+        "Pit/Plank.png": {
+          "bytes": 27484,
+          "sha256": "26d6cb566d7e5c0fe2bc56261c17bd9e8d93d92b1db62db59988ffef41aae301"
+        },
+        "Pit/PodL.png": {
+          "bytes": 77963,
+          "sha256": "c9c3675f1ac682497a11b0bd3f83c999be78879287b5859ecee827527720ee65"
+        },
+        "Pit/PodR.png": {
+          "bytes": 78649,
+          "sha256": "71294485b24690378c117645add74606a0429c9d7afe7a4a850b78b8c60352b6"
+        },
+        "Pit/Port.png": {
+          "bytes": 14827,
+          "sha256": "a5b6b654becb6a09ba7fb4210cc39158ce16eaca4a7768ffa7ea91fcc9f86383"
+        },
+        "Pit/Pressure.png": {
+          "bytes": 316849,
+          "sha256": "240099e33f165f67bd6a18ae02409216a37911e33ffd7bdf699d5894f317b7ae"
+        },
+        "Pit/RaceLCD.png": {
+          "bytes": 27508,
+          "sha256": "3a9e51dec967c04286c01fb3bcfe50efe95c1deb312e7708ae3eea59ec036298"
+        },
+        "Pit/Rear.bin": {
+          "bytes": 68813592,
+          "sha256": "0be813701c04fc5f8e3c1f9d0506a58206849dfe8a44d257bfe186dadb664a32"
+        },
+        "Pit/Rear.json": {
+          "bytes": 53570,
+          "sha256": "58ad2818f82655c8f1eaca39be93e243744f81ad4e4bbe997b708b5e8d4fb6a6"
+        },
+        "Pit/Rear.png": {
+          "bytes": 2677131,
+          "sha256": "8e1be31372600c738b9c2c723b42cae2bbeac9237890a84c397b9d714dde160f"
+        },
+        "Pit/ReflectPort.jpg": {
+          "bytes": 1589267,
+          "sha256": "04a16727bae69ea1fa1d04d83943cbbb8b4899e27dd6239bdfb61f795efb02ab"
+        },
+        "Pit/ReflectStarboard.jpg": {
+          "bytes": 1585629,
+          "sha256": "52c62552a40c09f729bd44326591bde7d0645500866d5bac8adce42f43247608"
+        },
+        "Pit/Release.png": {
+          "bytes": 29205,
+          "sha256": "6122f0e88fcea3dbd06194cc46ffc7d9ad4fc63e65881ca56d1489bdc19f3651"
+        },
+        "Pit/Resin.jpg": {
+          "bytes": 3983430,
+          "sha256": "57608c20d7762ed586eb0177322cadedfe3675246f6666b57c830865c70b58a0"
+        },
+        "Pit/Resin.ktx": {
+          "bytes": 22369984,
+          "sha256": "63b1bc1a273761406bceaaa05d0318d003ef5a5fcc313658dec6f1d8a8a0bbf5"
+        },
+        "Pit/RideBed.bin": {
+          "bytes": 2683080,
+          "sha256": "e49384d89902ea4773b59e9c45f84688cef00ae41cc740bb5f350e196757fbc3"
+        },
+        "Pit/Ring.json": {
+          "bytes": 672028,
+          "sha256": "39c8dbec11cd6e02b394ad44902229c5553d3b98fdd3ac41f7cf75c52388315f"
+        },
+        "Pit/Roller.png": {
+          "bytes": 14827,
+          "sha256": "50f70483cba810cedb12ce18a56e7d02078e03668d4438eb9f507c34f201d034"
+        },
+        "Pit/RotDiff.png": {
+          "bytes": 16157,
+          "sha256": "852b4a603d61651734d082326ac9f4d836f6421e57e7142770d9d708f2d5511b"
+        },
+        "Pit/RotEngine.png": {
+          "bytes": 17519,
+          "sha256": "d3a526e14e2b317b96fbf7c663b8fdb6043a0ae70c0162ddab2ef8937b288289"
+        },
+        "Pit/RotMix.png": {
+          "bytes": 17538,
+          "sha256": "db8bfcfabf4a7480089f8295b071a73f0c8dbe414b39bfd51d116d8baccf7a25"
+        },
+        "Pit/RotStart.png": {
+          "bytes": 16590,
+          "sha256": "ad55dfe88bd6ccc4d1afd64db54b4a9087007266cf7296f28bc8ebaaf212862a"
+        },
+        "Pit/RotTraction.png": {
+          "bytes": 16178,
+          "sha256": "e353fdf712b77d2a67a6f4c49ee5807a7c80ebef5787ba0903e09f61e5379aaa"
+        },
+        "Pit/Rough.png": {
+          "bytes": 655,
+          "sha256": "68f2c96537709e42095963b9a0cc8c2a137867fab90407f7736468a8be378976"
+        },
+        "Pit/RubberRim.png": {
+          "bytes": 9080,
+          "sha256": "a1e4c694f3a90cd62b1a0eedc71d20e431a171f4c64ab94889ef352b70a76f7b"
+        },
+        "Pit/Segment.png": {
+          "bytes": 149789,
+          "sha256": "00a0a87b900937b90adc843560f71ebe60c6d5670b3940201c8474822fbe0f74"
+        },
+        "Pit/ShadowLine.png": {
+          "bytes": 32736,
+          "sha256": "69bfde92895f6ec2e15cbc7ad0e68429d8a392a696ecb069ebb4a253dd5b70d9"
+        },
+        "Pit/ShieldEdge.png": {
+          "bytes": 16004,
+          "sha256": "5b8a1a29cf23f65818923acac0925f03839f42e88176fd8758b8d3ba8a83fa05"
+        },
+        "Pit/ShroudL.png": {
+          "bytes": 129373,
+          "sha256": "ad80ec48de1639c40f1bfafc76a8ee72727483a66ac3a20b33bf53bfa8621c05"
+        },
+        "Pit/ShroudR.png": {
+          "bytes": 131074,
+          "sha256": "253a50508d9ec32aa95139445deaa4766d73220787481d230684b05807b2679f"
+        },
+        "Pit/Sleeve.png": {
+          "bytes": 13591,
+          "sha256": "4cae9ad046c49def60bfead693431ada92b244eaa53771d26ddb1d0c507d0dd6"
+        },
+        "Pit/Stamp.png": {
+          "bytes": 24484,
+          "sha256": "ce6d4573e9a5373addb55cd7cd7681e3bc57c149f6c0f1e37179b73e5e5782fc"
+        },
+        "Pit/Stand.pages": {
+          "bytes": 15747032,
+          "sha256": "27b622ea47fdbffbbf16b73df28a87b05250545c6cb03445d6eb18061cd3e463"
+        },
+        "Pit/StandSurface.jpg": {
+          "bytes": 1306035,
+          "sha256": "3c2f0f87ac136f261369b3d6e1a293a412106fcee90b22838378850b9cb8fcfe"
+        },
+        "Pit/StandSurface.ktx": {
+          "bytes": 12583292,
+          "sha256": "69122ed44dc890690b932384a83b684b458d129a325751ec6fd79bcc4799b11d"
+        },
+        "Pit/Standby.png": {
+          "bytes": 35170,
+          "sha256": "3cd014a668933c2642b5d0a7ce4a67935a8dd738ac4e38abf95d7878dd0dc7d4"
+        },
+        "Pit/Sting.png": {
+          "bytes": 136696,
+          "sha256": "5a108256299c72a3681d27a2524a910469757060a947cedad0403c53d4006a27"
+        },
+        "Pit/Stripe.jpg": {
+          "bytes": 459878,
+          "sha256": "51daa2e2078eee0fa12fa62ffbbc77f59574d7e6a28719b9fbbe83ddf967e644"
+        },
+        "Pit/Studio.rgba16": {
+          "bytes": 37748736,
+          "sha256": "fa4abdd07d9a8f03a4f6860e1cd2a09c5331b38766a7fdb6a22d2cd1aa905cdd"
+        },
+        "Pit/Team.png": {
+          "bytes": 109575,
+          "sha256": "211a2b1e0c855f869899890ec4fa3036d32f419c5601caa3f6df93718b886953"
+        },
+        "Pit/TipL.png": {
+          "bytes": 30556,
+          "sha256": "2a42a0bc294912c498be9a2609b9584ade85e990f36ab87f1f0bd47b16f7e86b"
+        },
+        "Pit/TipR.png": {
+          "bytes": 30556,
+          "sha256": "2a42a0bc294912c498be9a2609b9584ade85e990f36ab87f1f0bd47b16f7e86b"
+        },
+        "Pit/ToolFinish.json": {
+          "bytes": 1536,
+          "sha256": "b5c69276674eff59ea3a1ef0c91d8ec540e9ad28fffa4c9804be77697b186b18"
+        },
+        "Pit/ToolGloss.jpg": {
+          "bytes": 9522682,
+          "sha256": "3a3cce4b31bb213d488d0432048aff501976624f94ed0cbe4946fcf4d0fcb50c"
+        },
+        "Pit/ToolMetal.jpg": {
+          "bytes": 6164058,
+          "sha256": "3b202aeb8aa76a1df07cdee2418547fbd516218cf999a78aa3bfb41ce2323a4e"
+        },
+        "Pit/ToolRelief.png": {
+          "bytes": 1240,
+          "sha256": "32fe8f7e95c6fbd307ae2cda5da6b10cd0bb0f86297e903ce3cea4a6a5e5a872"
+        },
+        "Pit/ToolUV.bin": {
+          "bytes": 10015576,
+          "sha256": "1830b44261a91194839c5bcd6514f750288735f8bbe89909ac2ed55319031b65"
+        },
+        "Pit/Toolroom.rgba16": {
+          "bytes": 9437184,
+          "sha256": "2f01634260bfa40677cd7dde72e2cc96a25c5ddd120176af7a7aff92ed78bb57"
+        },
+        "Pit/Tread.jpg": {
+          "bytes": 1565495,
+          "sha256": "352172f3900a13733464cd50b86be9cc1a9ffd8d1b320312dab39a8f15ec6a97"
+        },
+        "Pit/Tread.ktx": {
+          "bytes": 4370400,
+          "sha256": "afa9ec961b8cd666b2bc3280598409dc0cb87d1412f424d4f9f2cd9fa9bb3385"
+        },
+        "Pit/TreadGloss.png": {
+          "bytes": 1914491,
+          "sha256": "3707993fcb3658a42e029d4fe38e8213d3e3203f4093d998756cb63239a94ee2"
+        },
+        "Pit/TreadNormal.png": {
+          "bytes": 4868306,
+          "sha256": "0cecfd11a234a6ec5203f11a0cc7f7f4122e404bdc39596974a100fa75cbac6e"
+        },
+        "Pit/TreadRoll1.png": {
+          "bytes": 137428,
+          "sha256": "8e418551663610962624b53f76caeab68c9fa926b35ed38bb5fd0843910da241"
+        },
+        "Pit/TreadRoll1Gloss.png": {
+          "bytes": 55497,
+          "sha256": "69bd61bdb0d935414b547ee81bee5b384b264ffdd5e694d04285ca0f6efc7290"
+        },
+        "Pit/TreadRoll1Normal.png": {
+          "bytes": 86888,
+          "sha256": "96ed9b32cf3074eba7b0319ef78ce3c1cfa98a73a900949d9f9329ba7bf20c67"
+        },
+        "Pit/TreadRoll2.png": {
+          "bytes": 87351,
+          "sha256": "35030a0d68d43aeb1b6d4a5894f6ef84a01a97b8e9bfbfbca3ec6088a79c1e71"
+        },
+        "Pit/TreadRoll2Gloss.png": {
+          "bytes": 43652,
+          "sha256": "d24c02ecf367bd8d82a2a6800920dbb818f838364dd69f48d7e5fbea35353278"
+        },
+        "Pit/TreadRoll2Normal.png": {
+          "bytes": 39921,
+          "sha256": "0b1b50bb02987c98e61ca14f206446c76d0bfb3dd2ea4375ecc29bb920a64426"
+        },
+        "Pit/TreadRoll3.png": {
+          "bytes": 46440,
+          "sha256": "3d83ccd3db6fe659fc113e0440d49fd336bf790788b0507c7d6dbea90c0c147f"
+        },
+        "Pit/TreadRoll3Gloss.png": {
+          "bytes": 23059,
+          "sha256": "b1ca3573030e88de817f68093be944aee4ea483c67368d4ea806c6c36468287c"
+        },
+        "Pit/TreadRoll3Normal.png": {
+          "bytes": 20174,
+          "sha256": "fa02ce65ede18262f5980f73f0a6031435081ff144633b2880e14e93f15644c3"
+        },
+        "Pit/TreadRoll4.png": {
+          "bytes": 35080,
+          "sha256": "23b268e43ed74f8276d9bbae75ed97216c81e02d99b2ed4b28f6411096b5d867"
+        },
+        "Pit/TreadRoll4Gloss.png": {
+          "bytes": 18596,
+          "sha256": "7794b97a6904e1e04f964a1be0b45adae81e2c61e12fe012ce072b4df0e68e6a"
+        },
+        "Pit/TreadRoll4Normal.png": {
+          "bytes": 13815,
+          "sha256": "75f58dace34637b3d8c7f352d724b212162f7f086451205c1e8efb65d61f8f14"
+        },
+        "Pit/TreadRoll5.png": {
+          "bytes": 27695,
+          "sha256": "1b0dcaca6515dc4179a81b4ffd813a74aee5029ce0dd1d3e97c300d6fe1be8b0"
+        },
+        "Pit/TreadRoll5Gloss.png": {
+          "bytes": 15168,
+          "sha256": "b2ca2958a60f7a09fc2429e267fa71df09247995e681139faeda8f6968ffbe98"
+        },
+        "Pit/TreadRoll5Normal.png": {
+          "bytes": 10469,
+          "sha256": "4b0f3e3346a2c051c883b1faff22b49d183d051b1a5587e054a619c9dc9c4d64"
+        },
+        "Pit/TreeTrunk.jpg": {
+          "bytes": 479596,
+          "sha256": "1fe1cbe18fcb95285cd55a45390aa3ccd28062f9690cbff989c050ace2095e02"
+        },
+        "Pit/Trench.jpg": {
+          "bytes": 423269,
+          "sha256": "bb64352aa2dab0b2556c4c16f7c4331efd42a8d9c84bae86b4a41d6904b92d5b"
+        },
+        "Pit/TrenchGloss.jpg": {
+          "bytes": 179474,
+          "sha256": "a0191481e1d6a0267e3271d2fe3f3aa1df7d46ff3fa18f848505cc92d3082d7a"
+        },
+        "Pit/TrenchNormal.jpg": {
+          "bytes": 620885,
+          "sha256": "621012db8bc2d7ba21e59b071b446d9ee91be918d0033355462dc7b256487b83"
+        },
+        "Pit/TubL.png": {
+          "bytes": 25309,
+          "sha256": "ec86f69796f8ffd6d2cbb13620093058a5bb5f16ae20e4d8cd91506c5375c76b"
+        },
+        "Pit/TubR.png": {
+          "bytes": 25310,
+          "sha256": "875a76bd7571bdcb957ac92243defd9e6b1eef0861a8c08a5ea5b59eac3b5bfb"
+        },
+        "Pit/UprightTeam.png": {
+          "bytes": 195913,
+          "sha256": "d0a8a602b4cc12367dc702c4746331dfa135ea8f1e562635df59ba55d1061762"
+        },
+        "Pit/WallRear.png": {
+          "bytes": 72733,
+          "sha256": "40e9155de9c11e910b99023c744c5ba9ec59d2112782d715937fc1ceba53d68e"
+        },
+        "Pit/WallRearRoll1.png": {
+          "bytes": 40637,
+          "sha256": "a4ac15cca467d45ae1caf735793c8bd9737a4450049fc761f7069a60f47ae05c"
+        },
+        "Pit/WallRearRoll2.png": {
+          "bytes": 41080,
+          "sha256": "ed9aee801450be2b27f9b0ff79ab25f0523fc342725cf0dc5285a0824f834d12"
+        },
+        "Pit/WallRearRoll3.png": {
+          "bytes": 23986,
+          "sha256": "a1aeba01a8151d08e3956d5dd64c7713a35e36cad2fd184ac3966654e6c71c00"
+        },
+        "Pit/WallRearRoll4.png": {
+          "bytes": 16104,
+          "sha256": "e3971d13bee4b224a4acc6cc9916a72a21a8b7c18214d11e724944966b4feef1"
+        },
+        "Pit/WallRearRoll5.png": {
+          "bytes": 18550,
+          "sha256": "9e31c1a6d4cccbd9efe7b0a72ca084be0e9e2b745e01c4c4dc2c2b7ce6dab7f9"
+        },
+        "Pit/WallRubber.png": {
+          "bytes": 73007,
+          "sha256": "30f209b633c31a1a9d4666d43587efcfebf6431435c2095ef2e0a93e56f45188"
+        },
+        "Pit/WallRubberRoll1.png": {
+          "bytes": 40639,
+          "sha256": "66e31ba3ae3d98286a04719ea13fb3d7012026b0211ec91eadab0d256dae504c"
+        },
+        "Pit/WallRubberRoll2.png": {
+          "bytes": 41052,
+          "sha256": "c0640b103c69ab5b03fb93a5e125cf2504148e9f69b6b214e70e2c89aacbd6f9"
+        },
+        "Pit/WallRubberRoll3.png": {
+          "bytes": 23955,
+          "sha256": "48b877cb52150363417c7f23229482d5fa86ebae00064140c6d803ae6dabd296"
+        },
+        "Pit/WallRubberRoll4.png": {
+          "bytes": 16097,
+          "sha256": "ea68e2e32fb19a0ecbea569c4317ff36634d43779202f923d3ea56f30520a9b7"
+        },
+        "Pit/WallRubberRoll5.png": {
+          "bytes": 18541,
+          "sha256": "dd8a55cf3a818f9c691418bff09c367986920c27aea74c32411effd1d345c6a0"
+        },
+        "Pit/Warmer.png": {
+          "bytes": 4285,
+          "sha256": "b30bc6164ee79e4b162a340328192a964451a1d4673256636018480da11fe760"
+        },
+        "Pit/Weave.jpg": {
+          "bytes": 167512,
+          "sha256": "3d54ca25cb353a97ca15d00034d95139130c5dc2372129bc753a03aafd7c8248"
+        },
+        "Pit/WeaveGloss.png": {
+          "bytes": 20280,
+          "sha256": "e900ea125ae22332abef3b2bcdc2bead7d25a76a55e1d396882da209ff8158d5"
+        },
+        "Pit/WeaveNormal.png": {
+          "bytes": 241407,
+          "sha256": "329df607a0ff460da5d04b563254099c89dd5475a7cf7041ad1bdd44a4189e15"
+        },
+        "Pit/WireMesh.png": {
+          "bytes": 43274,
+          "sha256": "53d4e2f33a2ada79b4b2a7e9994e88510feb9e8723a92717718548710c0a6e90"
+        },
+        "Pit/Workshop.pages": {
+          "bytes": 62021627,
+          "sha256": "4037aa25aad3c0ae88cdf7da1f91ba4ce4e7e2b08564bd5cb36e1ac6f9b6757c"
+        }
+      }
+    }
+  ]
+}

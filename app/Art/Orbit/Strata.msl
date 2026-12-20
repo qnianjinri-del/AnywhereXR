@@ -1,0 +1,138 @@
+#include <metal_stdlib>
+using namespace metal;
+// ARC 07 | Strata. 3-D intersections in Earth radii. Texture coordinates on the
+// visible cap are equidistant in angle, preserving detail close to the limb.
+constexpr sampler field(coord::normalized,address::repeat,filter::linear);
+constexpr sampler ground(coord::normalized,address::clamp_to_edge,filter::linear);
+float2 stGeo(float3 n,float adv){
+    float a=.4101524;
+    return float2(atan2(n.x,cos(a)*n.z-sin(a)*n.y)+adv,
+                  asin(clamp(sin(a)*n.z+cos(a)*n.y,-1.f,1.f))-a);
+}
+float2 stTopo(float2 geo){ return geo*float2(.4476233,-.5115695)+.5; }
+float2 stWeather(float2 geo){return geo*float2(.15915494,-.31830989)+float2(.57639,.3694444);}
+float3 stNoise(texture2d<float> tex,float2 p){return tex.sample(field,p).rgb-.50;}
+float stCloud(texture2d<float> coarse,texture2d<float> noise,float2 p,float var){
+    float2 u=stWeather(p);
+    float3 curl=stNoise(noise,p*1.6+float2(.023,var));
+    float f=coarse.sample(field,u+curl.rg*.0011).r;
+    if(f<.043)return 0;
+    float3 a=stNoise(noise,p*3.7+curl.xy*.004);
+    float3 b=stNoise(noise,p*15.3+a.xy*.012);
+    float3 c=stNoise(noise,p*42.4+b.zy*.005);
+    return smoothstep(.25,1.13,f+.057+(a.x*.48+a.y*.28+a.z*.11+b.x*.236+b.y*.14+c.x*.19+c.y*.113)*(.52+.67*f));
+}
+float3 stTone(float3 x){
+    x=max(x,0.f);
+    return saturate((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14));
+}
+// This sampler only addresses the exact tiles. UVs are clamped in whole-map space,
+// then translated into a tile with a one-texel guard at its lower and right edges.
+constexpr sampler exact(coord::pixel,address::clamp_to_edge,filter::linear);
+float3 stCoast(texture2d<float> map,texture2d<uint,access::read> index,
+               texture2d<float> shores,float2 uv) {
+    if(index.get_width()>1) {
+        float2 p=clamp(uv*float2(7680,6720)-.5f,0.f,float2(7679,6719));
+        uint2 cell=uint2(p)>>3u;
+        uint id=index.read(cell).r;
+        if(id) {
+            id-=1;
+            float2 pixel=float2(id&511u,id>>9u)*9.f + (p-float2(cell)*8.f)+.5f;
+            return shores.sample(exact,pixel).rgb;
+        }
+    }
+    return map.sample(ground,uv).rgb;
+}
+kernel void earth(texture2d<float,access::write> out [[texture(0)]],
+                  texture2d<float> map [[texture(1)]],texture2d<float> lights [[texture(2)]],
+                  texture2d<float> weather [[texture(3)]],texture2d<float> clouds [[texture(4)]],
+                  texture2d<uint,access::read> tiles [[texture(5)]],texture2d<float> shores [[texture(6)]],
+                  constant float4 &clock [[buffer(0)]],uint2 id [[thread_position_in_grid]]){
+    id.y+=uint(clock.w);
+    uint width=out.get_width();
+    if(id.y>=out.get_height() || id.x>=width)return;
+    float2 p=((float2(id)+.5)/float(width)-.5)*float2(2.10,-2.10);
+    const float r0=1.2540;
+    float horizon=asin(1.f/r0);
+    float h=length(p), lim=h-horizon;
+    if(lim>.124){out.write(float4(0),id);return;}
+    float2 spoke=p/max(.000001,h);
+    float2 sunangle=normalize(float2(-.434,.901));
+    float phase=clock.x;
+    float rise=smoothstep(-.46,.04,phase);
+    float orb=horizon+.015+.095*phase;
+    float2 ps=orb*sunangle;
+    float dx=length(ps-p),tangent=(1.-dot(spoke,sunangle));
+    float around=exp(-11.0*tangent);
+    float3 S=normalize(float3(-.776,.749,phase*.77-.002));
+    float neb=exp(-max(.0,lim)*88.);
+    float3 c=0.;
+    float opacity=1.;
+    float lum=pow(saturate(.43+.54*dot(sunangle,spoke)+phase*.37),.66);
+    if(lim<.00001){
+        float sn=sin(h);
+        float cs=cos(h);
+        float hit=r0*cs-sqrt(max(.0,1.-r0*r0*sn*sn));
+        float3 rd=float3(spoke*sn,-cs);
+        float3 P=normalize(float3(0,0,r0)+hit*rd);
+        float3 V=-rd;
+        float mu=saturate(dot(V,P));
+        float2 lat=stGeo(P,clock.y);
+        float2 uv=stTopo(lat);
+        float3 surf=stCoast(map,tiles,shores,uv);
+        float sea=smoothstep(.02,.068,surf.b-surf.r*.81)*(1.-smoothstep(.10,.31,surf.r));
+        float light=dot(S,P);
+        float day=smoothstep(-.15,.225,light);
+        float blue=smoothstep(-.365,.06,light);
+        float3 H=normalize(S+V);
+        float m=clamp(dot(P,H),0.f,1.f);
+        float spec=pow(m,112.)*.29+pow(m,271.)*.63;
+        float3 albedo=pow(saturate(surf+.014),float3(1.74))*.718;
+        albedo=albedo*float3(.8,.91,1.05)+float3(.009,.015,.025);
+        float2 weatherLat=lat+float2(clock.z*.000006,.0);
+        float2 flow=stNoise(clouds,weatherLat*3.01).xy;
+        float glints=clouds.sample(field,lat*8.44+flow*.037).r;
+        float reef=pow(saturate(surf.g*5),1.5);
+        float3 water=mix(float3(.002,.017,.056),float3(.0,.136,.219),reef)+float3(1.,.8,.66)*spec*(glints*.84+.58);
+        float3 base=mix(albedo,water,sea);
+        float3 lit=mix(float3(.84,.29,.095),float3(.95,.903,.987),smoothstep(-.02,.32,light));
+        float2 step=normalize(float2(S.x,S.y))*float2(.004,-.0037);
+        float2 gust=weatherLat+.001*flow;
+        float cloud=stCloud(weather,clouds,gust,clock.z*.00033);
+        float shadow=stCloud(weather,clouds,gust+step*float2(1,-1),clock.z*.00033);
+        float relief=saturate(.48+(cloud-shadow)*1.95);
+        float haze=pow(1.-mu,2.5);
+        float3 dayLand=base*(.26+.77*max(0.,light))*(1.0-.68*shadow);
+        float glows=lights.sample(ground,uv).r;
+        // Artificial city lighting under cloud; dim cobalt airglow.
+        float3 night=base*float3(.024,.045,.084)+float3(.001,.002,.006);
+        night+=float3(1.,.511,.185)*pow(glows,1.08)*2.32*(1.-.85*cloud);
+        float3 cloudColor=mix(float3(.004,.011,.029),lit*(.421+.48*relief)*(.482+max(.0,light)*1.04),day);
+        float cloudAlpha=saturate(pow(cloud,1.14)*1.14);
+        c=mix(mix(night,dayLand*lit,day),cloudColor,cloudAlpha*.95);
+        c+=float3(.023,.09,.245)*(.22+.78*day)*(.4+haze);
+        c=mix(c,float3(.089,.284,.587)*(.176+.916*blue),haze*.78);
+        float striation=pow(saturate(1.+lim*7.),3.);
+        c+=float3(.015,.065,.16)*striation;
+        float aurora=1.-smoothstep(.035,.14,abs(lim+.065+.009*sin(p.x*29.0)+.026*cos(p.x*11.2)));
+        aurora*= (1.-day)*smoothstep(.41,.62,spoke.y)*smoothstep(.15,.4,p.x);
+        float streak=clouds.sample(field,float2(p.x*1.43+.025*sin(lim*26.0)+clock.z*.00015,p.y*.09)).g;
+        c+=float3(.007,.18,.13)*aurora*pow(streak,1.5);
+    }else{opacity=saturate(neb*2.13+(1.-smoothstep(.012,.118,dx))*rise);}
+    float litrim=.23+lum*.78;
+    float3 rim=(float3(.018,.203,.64)*exp(-abs(lim)*83.)+float3(.16,.56,.97)*exp(-abs(lim-.0013)*245.))*litrim;
+    float gold=pow(around,2.)*rise;
+    rim+=float3(.82,.218,.046)*gold*exp(-abs(lim)*43.);
+    c+=rim;
+    float r=length((ps-p)*float2(.39,2.4));
+    float flare=.6*exp(-dx*14.)+.42*exp(-r*14.)+3.83*exp(-dx*54.)+2.44*exp(-length((ps-p)*float2(.18,24.))*20.);
+    c+=float3(1.36,.63,.215)*flare*rise+float3(2.4,1.72,1.22)*(1.-smoothstep(.008,.011,dx))*rise;
+    c+=float3(.78,.18,.016)*pow(around,2.)*rise*exp(-abs(lim)*16.);
+    if(lim>0)opacity=max(opacity,saturate(flare*3.2*rise));
+    c=stTone(c*1.29);
+    if(lim>0.) c=mix(c,c/max(.045,opacity),.74);
+    if(lim>0.)opacity*=1.-smoothstep(.078,.122,lim);
+    float d=fract(52.982*fract(dot(float2(id),float2(.06711056,.00583715))))-.5;
+    c=saturate(c+(.0009+.003*sqrt(c))*d);
+    out.write(float4(c,saturate(opacity)),id);
+}
